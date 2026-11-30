@@ -16,30 +16,40 @@ Sou aprendiz na **WEG** e estudo **Automação e Cibersistemas** no CentroWEG. G
 
 ## 🛠️ Tecnologias e ferramentas
 
-<div align="center">
-
-**Linguagens**
-
-<img src="https://skillicons.dev/icons?i=py,js&theme=dark" alt="Python e JavaScript">
-
-**Back-end**
-
-<img src="https://skillicons.dev/icons?i=flask,nodejs&theme=dark" alt="Flask e Node.js">
-
-**Banco de dados**
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL">
-
-**Hospedagem**
-
-![Render](https://img.shields.io/badge/Render-552583?style=for-the-badge&logo=render&logoColor=FDB927)
-![Railway](https://img.shields.io/badge/Railway-552583?style=for-the-badge&logo=railway&logoColor=FDB927)
-
-**Ferramentas de desenvolvimento**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,arduino&theme=dark" alt="Git, GitHub, Docker, VS Code, Postman e Arduino">
-
-</div>
+<table align="center">
+  <tr>
+    <th align="center">Linguagens</th>
+    <th align="center">Back-end</th>
+    <th align="center">Banco de dados</th>
+    <th align="center">Hospedagem</th>
+    <th align="center">Ferramentas</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"><br><br>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask"><br><br>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&amp;logo=render&amp;logoColor=black" alt="Render"><br><br>
+      <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&amp;logo=railway&amp;logoColor=white" alt="Railway">
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"><br><br>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"><br><br>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"><br><br>
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code"><br><br>
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman"><br><br>
+      <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino">
+    </td>
+  </tr>
+</table>
 
 ## 📂 Projetos em destaque
 
