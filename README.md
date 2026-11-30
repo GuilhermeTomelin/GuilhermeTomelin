@@ -21,6 +21,13 @@ Sou aprendiz na **WEG** e estudo **Automação e Cibersistemas** no CentroWEG. G
 ![Docker](https://img.shields.io/badge/Docker-552583?style=for-the-badge&logo=docker&logoColor=FDB927)
 ![Git](https://img.shields.io/badge/Git-552583?style=for-the-badge&logo=git&logoColor=FDB927)
 ![GitHub](https://img.shields.io/badge/GitHub-552583?style=for-the-badge&logo=github&logoColor=FDB927)
+![Flask](https://img.shields.io/badge/Flask-552583?style=for-the-badge&logo=flask&logoColor=FDB927)
+![Node.js](https://img.shields.io/badge/Node.js-552583?style=for-the-badge&logo=nodedotjs&logoColor=FDB927)
+![Render](https://img.shields.io/badge/Render-552583?style=for-the-badge&logo=render&logoColor=FDB927)
+![Railway](https://img.shields.io/badge/Railway-552583?style=for-the-badge&logo=railway&logoColor=FDB927)
+![Postman](https://img.shields.io/badge/Postman-552583?style=for-the-badge&logo=postman&logoColor=FDB927)
+![Arduino](https://img.shields.io/badge/Arduino-552583?style=for-the-badge&logo=arduino&logoColor=FDB927)
+![VS Code](https://img.shields.io/badge/VS%20Code-552583?style=for-the-badge&logo=visualstudiocode&logoColor=FDB927)
 
 ## 📂 Projetos em destaque
 
