@@ -22,6 +22,12 @@ Sou aprendiz na **WEG** e estudo **Automação e Cibersistemas** no CentroWEG. G
 ![Git](https://img.shields.io/badge/Git-552583?style=for-the-badge&logo=git&logoColor=FDB927)
 ![GitHub](https://img.shields.io/badge/GitHub-552583?style=for-the-badge&logo=github&logoColor=FDB927)
 
+## 📂 Projetos em destaque
+
+<div align="center">
+  <a href="https://github.com/GuilhermeTomelin?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR%20MEUS%20REPOSIT%C3%93RIOS-552583?style=for-the-badge&amp;logo=github&amp;logoColor=FDB927" alt="Explorar meus repositórios"></a>
+</div>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GuilhermeTomelin/GuilhermeTomelin/output/github-contribution-grid-snake-dark.svg?v=2">
