@@ -14,6 +14,11 @@
 
 Sou aprendiz na **WEG** e estudo **Automação e Cibersistemas** no CentroWEG. Gosto de unir automação industrial, inteligência artificial e dados para resolver problemas reais, e quero construir minha carreira com projetos, tecnologia e liderança.
 
+## Certificados
+
+- **RADAR Tech: Difusão Tecnológica e Produtividade na Indústria** · SENAI/SC · 5h · 2026
+- **Assistente Administrativo** · SENAI
+
 ## Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-552583?style=for-the-badge&logo=python&logoColor=FDB927)
